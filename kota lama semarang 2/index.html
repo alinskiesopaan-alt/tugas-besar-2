@@ -1,0 +1,448 @@
+<!doctype html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+        <title>waroeng kopi lien</title>
+
+        <!--feather-icon-->
+        <script src="https://unpkg.com/feather-icons"></script>
+
+        <!--fonts-->
+        <link rel="preconnect" href="https://fonts.googleapis.com" />
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+        <link
+            href="https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap"
+            rel="stylesheet"
+        />
+
+        <link rel="stylesheet" href="css/style.css" />
+    </head>
+    <body>
+        <!--nav start-->
+        <nav class="navbar">
+            <a href="#" class="navbar-logo">Waroeng<span>alin</span></a>
+
+            <div class="navbar-nav">
+                <a href="#home">Home</a>
+                <a href="#about">Tentang kami</a>
+                <a href="#menu">Menu</a>
+                <a href="#contact">Contact</a>
+            </div>
+
+            <div class="navbar-extra">
+                <a href="#" id="search"><i data-feather="search"></i></a>
+                <a href="#" id="shopping-cart"
+                    ><i data-feather="shopping-cart"></i
+                ></a>
+                <a href="#" id="hamburger-menu"><i data-feather="menu"></i></a>
+            </div>
+        </nav>
+        <!--nav end-->
+
+        <!-- hero section start -->
+        <section class="hero" id="home">
+            <main class="content">
+                <h1>Mari Kita Ngopi<span>KAWANN</span></h1>
+                <p>ayo nikmati secangkir kopi di waroeng kopi ALINN</p>
+                <a href="" class="cta">Ayo beli</a>
+            </main>
+        </section>
+        <!-- hero section end -->
+
+        <!-- tentang/about section awal -->
+        <section id="about" class="about">
+            <h2><span>Tentang</span> kami</h2>
+
+            <div class="row">
+                <div class="about-img">
+                    <img src="asset/about.avif" alt="tentang alin" />
+                </div>
+                <div class="content">
+                    <h3>mengapa memilih kopi kami?</h3>
+                    <p>
+                        Kami di Waroeng Kopi Alin sangat bangga dengan kualitas
+                        kopi yang kami sajikan. Setiap cangkir kopi yang kami
+                        hidangkan dibuat dengan dedikasi tinggi dan perhatian
+                        terhadap detail. Biji kopi yang kami gunakan dipilih
+                        dengan teliti dari perkebunan terbaik
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- tentang/about section akhir -->
+
+        <!-- menu section start -->
+        <section id="menu" class="menu">
+            <h2><span>Menu</span> Kami</h2>
+            <p>
+                Nikmati berbagai pilihan kopi dan makanan lezat yang kami
+                sajikan dengan cinta
+            </p>
+
+            <div class="row">
+                <div class="menu-card">
+                    <img
+                        src="asset/espresso.avif"
+                        alt="Espresso"
+                        class="menu-card-img"
+                    />
+                    <h3 class="menu-card-title">Espresso</h3>
+                    <p class="menu-card-price">IDR 15K</p>
+                    <p class="menu-card-desc">
+                        Kopi espresso murni dengan cita rasa yang kuat dan kaya,
+                        disajikan dengan teknik yang sempurna.
+                    </p>
+                </div>
+                <div class="menu-card">
+                    <img
+                        src="asset/capucino.avif"
+                        alt="Cappuccino"
+                        class="menu-card-img"
+                    />
+                    <h3 class="menu-card-title">Cappuccino</h3>
+                    <p class="menu-card-price">IDR 20K</p>
+                    <p class="menu-card-desc">
+                        Perpaduan sempurna antara espresso, susu steamed, dan
+                        foam yang lembut dengan seni latte yang indah.
+                    </p>
+                </div>
+                <div class="menu-card">
+                    <img
+                        src="asset/late.avif"
+                        alt="Latte"
+                        class="menu-card-img"
+                    />
+                    <h3 class="menu-card-title">Latte</h3>
+                    <p class="menu-card-price">IDR 22K</p>
+                    <p class="menu-card-desc">
+                        Espresso dengan susu steamed yang creamy, disajikan
+                        dengan seni latte yang memukau.
+                    </p>
+                </div>
+                <div class="menu-card">
+                    <img
+                        src="asset/kopi.avif"
+                        alt="Americano"
+                        class="menu-card-img"
+                    />
+                    <h3 class="menu-card-title">Americano</h3>
+                    <p class="menu-card-price">IDR 18K</p>
+                    <p class="menu-card-desc">
+                        Espresso yang dicampur dengan air panas, memberikan cita
+                        rasa kopi yang halus dan menyegarkan.
+                    </p>
+                </div>
+                <div class="menu-card">
+                    <img
+                        src="asset/mocha.avif"
+                        alt="Mocha"
+                        class="menu-card-img"
+                    />
+                    <h3 class="menu-card-title">Mocha</h3>
+                    <p class="menu-card-price">IDR 25K</p>
+                    <p class="menu-card-desc">
+                        Perpaduan espresso, cokelat, dan susu steamed yang
+                        menciptakan rasa manis yang sempurna.
+                    </p>
+                </div>
+                <div class="menu-card">
+                    <img
+                        src="asset/brew.avif"
+                        alt="Cold Brew"
+                        class="menu-card-img"
+                    />
+                    <h3 class="menu-card-title">Cold Brew</h3>
+                    <p class="menu-card-price">IDR 23K</p>
+                    <p class="menu-card-desc">
+                        Kopi yang diseduh dingin selama 12 jam, menghasilkan
+                        rasa yang halus dan rendah asam.
+                    </p>
+                </div>
+            </div>
+        </section>
+        <!-- menu section end -->
+
+        <!-- aside section start -->
+        <aside class="aside-section">
+            <div class="aside-container">
+                <div class="aside-content">
+                    <h2>Testimoni <span>Pelanggan</span></h2>
+                    <div class="testimoni-cards">
+                        <div class="testimoni-card">
+                            <div class="testimoni-header">
+                                <div class="testimoni-avatar">A</div>
+                                <div class="testimoni-info">
+                                    <h4>BINTANG</h4>
+                                    <p>⭐⭐⭐⭐⭐</p>
+                                </div>
+                            </div>
+                            <p class="testimoni-text">
+                                "Kopi di sini benar-benar istimewa! Aromanya
+                                menggugah selera dan rasanya sangat nikmat.
+                                Suasana di Kota Lama juga menambah pengalaman
+                                ngopi yang tak terlupakan."
+                            </p>
+                        </div>
+                        <div class="testimoni-card">
+                            <div class="testimoni-header">
+                                <div class="testimoni-avatar">S</div>
+                                <div class="testimoni-info">
+                                    <h4>PUTRA</h4>
+                                    <p>⭐⭐⭐⭐⭐</p>
+                                </div>
+                            </div>
+                            <p class="testimoni-text">
+                                "Pelayanan sangat ramah dan profesional. Latte
+                                art-nya indah sekali! Pasti akan kembali lagi
+                                untuk menikmati kopi berkualitas di sini."
+                            </p>
+                        </div>
+                        <div class="testimoni-card">
+                            <div class="testimoni-header">
+                                <div class="testimoni-avatar">B</div>
+                                <div class="testimoni-info">
+                                    <h4>GATHAFAN UCUP</h4>
+                                    <p>⭐⭐⭐⭐⭐</p>
+                                </div>
+                            </div>
+                            <p class="testimoni-text">
+                                "Tempat yang nyaman untuk bekerja sambil
+                                menikmati kopi. Wi-Fi cepat dan kopinya selalu
+                                fresh. Highly recommended!"
+                            </p>
+                        </div>
+                    </div>
+                </div>
+                <div class="aside-info">
+                    <h3>Info <span>Waroeng</span></h3>
+                    <div class="info-card">
+                        <i data-feather="clock"></i>
+                        <div>
+                            <h4>Jam Operasional</h4>
+                            <p>Senin - Minggu: 07:00 - 22:00 WIB</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i data-feather="map-pin"></i>
+                        <div>
+                            <h4>Lokasi</h4>
+                            <p>Kota Lama, Semarang, Jawa Tengah</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i data-feather="phone"></i>
+                        <div>
+                            <h4>Kontak</h4>
+                            <p>+62 812-3456-7890</p>
+                        </div>
+                    </div>
+                    <div class="info-card">
+                        <i data-feather="mail"></i>
+                        <div>
+                            <h4>Email</h4>
+                            <p>info@waroengalin.com</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </aside>
+        <!-- aside section end -->
+
+        <!-- contact section start -->
+        <section id="contact" class="contact">
+            <h2><span>Kontak</span> Kami</h2>
+            <p>Hubungi kami untuk reservasi, pertanyaan, atau saran</p>
+
+            <div class="row">
+                <div class="map">
+                    <iframe
+                        src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3959.1234567890123!2d110.4245!3d-6.9667!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zNsKwNTgnMDAuMSJTIDExMMKwMjUnMjguMiJF!5e0!3m2!1sid!2sid!4v1234567890123!5m2!1sid!2sid"
+                        width="100%"
+                        height="100%"
+                        style="border: 0"
+                        allowfullscreen=""
+                        loading="lazy"
+                        referrerpolicy="no-referrer-when-downgrade"
+                    ></iframe>
+                </div>
+                <form action="" class="contact-form">
+                    <div class="input-group">
+                        <i data-feather="user"></i>
+                        <input type="text" placeholder="Nama" required />
+                    </div>
+                    <div class="input-group">
+                        <i data-feather="mail"></i>
+                        <input type="email" placeholder="Email" required />
+                    </div>
+                    <div class="input-group">
+                        <i data-feather="phone"></i>
+                        <input type="tel" placeholder="No. Telepon" required />
+                    </div>
+                    <div class="input-group">
+                        <i data-feather="message-square"></i>
+                        <textarea
+                            placeholder="Pesan"
+                            rows="5"
+                            required
+                        ></textarea>
+                    </div>
+                    <button type="submit" class="btn">Kirim Pesan</button>
+                </form>
+            </div>
+        </section>
+        <!-- contact section end -->
+
+        <!-- footer start -->
+        <footer class="footer">
+            <div class="footer-container">
+                <div class="footer-content">
+                    <div class="footer-section">
+                        <h3 class="footer-logo">Waroeng<span>Alin</span></h3>
+                        <p class="footer-description">
+                            Nikmati secangkir kopi berkualitas tinggi di kawasan
+                            bersejarah Kota Lama Semarang. Kami menghadirkan
+                            pengalaman ngopi yang tak terlupakan dengan cita
+                            rasa yang autentik.
+                        </p>
+                        <div class="socials">
+                            <a
+                                href="#"
+                                class="social-link"
+                                aria-label="Instagram"
+                            >
+                                <i data-feather="instagram"></i>
+                            </a>
+                            <a
+                                href="#"
+                                class="social-link"
+                                aria-label="Twitter"
+                            >
+                                <i data-feather="twitter"></i>
+                            </a>
+                            <a
+                                href="#"
+                                class="social-link"
+                                aria-label="Facebook"
+                            >
+                                <i data-feather="facebook"></i>
+                            </a>
+                            <a
+                                href="#"
+                                class="social-link"
+                                aria-label="YouTube"
+                            >
+                                <i data-feather="youtube"></i>
+                            </a>
+                            <a
+                                href="#"
+                                class="social-link"
+                                aria-label="WhatsApp"
+                            >
+                                <i data-feather="message-circle"></i>
+                            </a>
+                        </div>
+                    </div>
+
+                    <div class="footer-section">
+                        <h4 class="footer-title">Quick Links</h4>
+                        <ul class="footer-links">
+                            <li>
+                                <a href="#home"
+                                    ><i data-feather="home"></i> Home</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#about"
+                                    ><i data-feather="info"></i> Tentang Kami</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#menu"
+                                    ><i data-feather="coffee"></i> Menu</a
+                                >
+                            </li>
+                            <li>
+                                <a href="#contact"
+                                    ><i data-feather="mail"></i> Kontak</a
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-section">
+                        <h4 class="footer-title">Kontak Info</h4>
+                        <ul class="footer-contact">
+                            <li>
+                                <i data-feather="map-pin"></i>
+                                <span
+                                    >Kota Lama, Semarang<br />Jawa Tengah,
+                                    Indonesia</span
+                                >
+                            </li>
+                            <li>
+                                <i data-feather="phone"></i>
+                                <span>+62 812-3456-7890</span>
+                            </li>
+                            <li>
+                                <i data-feather="mail"></i>
+                                <span>info@waroengalin.com</span>
+                            </li>
+                            <li>
+                                <i data-feather="clock"></i>
+                                <span
+                                    >Senin - Minggu<br />07:00 - 22:00 WIB</span
+                                >
+                            </li>
+                        </ul>
+                    </div>
+
+                    <div class="footer-section">
+                        <h4 class="footer-title">Newsletter</h4>
+                        <p class="newsletter-desc">
+                            Dapatkan update menu terbaru dan promo spesial
+                            langsung ke email Anda!
+                        </p>
+                        <form class="newsletter-form">
+                            <div class="newsletter-input">
+                                <i data-feather="mail"></i>
+                                <input
+                                    type="email"
+                                    placeholder="Masukkan email Anda"
+                                    required
+                                />
+                            </div>
+                            <button type="submit" class="newsletter-btn">
+                                <span>Subscribe</span>
+                                <i data-feather="send"></i>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+
+                <div class="footer-bottom">
+                    <div class="footer-divider"></div>
+                    <div class="footer-credit">
+                        <p>
+                            &copy; 2024 <span>Waroeng Alin</span>. All rights
+                            reserved.
+                        </p>
+                        <div class="footer-legal">
+                            <a href="#">Privacy Policy</a>
+                            <span>|</span>
+                            <a href="#">Terms of Service</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </footer>
+        <!-- footer end -->
+
+        <!--feather-icon-->
+        <script>
+            feather.replace();
+        </script>
+
+        <script src="js/script.js"></script>
+    </body>
+</html>
